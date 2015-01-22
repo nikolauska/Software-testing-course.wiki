@@ -22,6 +22,6 @@
 10. Log in  
   
 ### End state  
-- If contriboard has 3rd created borad intact then PASS  
+- If contriboard has 3rd created board intact then PASS  
 - If something else happens then FAIL   
 

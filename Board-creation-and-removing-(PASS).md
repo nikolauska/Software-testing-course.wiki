@@ -7,7 +7,7 @@
 ### Needed testing tools 
 - Operating system: Windows 7 professional, service pack 1
 - Browser: Mozilla Firefox 35.0     
-- Contriborad empty (no creted boards)    
+- Contriboard empty (no created boards)    
   
 ### Test case steps
 1. Log in  

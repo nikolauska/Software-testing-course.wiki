@@ -3,24 +3,24 @@
 > Owner: Niko Lehtovirta  
 > Date: 22.01.2014  
 > Comments:  
-
-### Needed testing tools
-- Browser: Mozilla Firefox
-- Contriborad empty (no creted boards)
-
+  
+### Needed testing tools  
+- Browser: Mozilla Firefox    
+- Contriborad empty (no creted boards)    
+  
 ### Test case steps
-1 Log in
-2 Create 5 boards (text doesn't matter)
-3 Log out
-4 Log in
-5 Remove 2 first created boards
-6 Log out again
-7 Log in
-8 Remove 2 last created boards
-9 Log out
-10 Log in
-
-### End state
-- Contriboard should have 3rd created board intact 
+1 Log in  
+2 Create 5 boards (text doesn't matter)  
+3 Log out  
+4 Log in  
+5 Remove 2 first created boards  
+6 Log out again  
+7 Log in  
+8 Remove 2 last created boards  
+9 Log out  
+10 Log in  
+  
+### End state  
+- Contriboard should have 3rd created board intact  
   
 

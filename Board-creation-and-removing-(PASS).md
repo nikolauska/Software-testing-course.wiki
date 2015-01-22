@@ -4,8 +4,9 @@
 > Date: 22.01.2014  
 > Comments: Test completed succesfully
   
-### Needed testing tools  
-- Browser: Mozilla Firefox    
+### Needed testing tools 
+- Operating system: Windows 7 professional, service pack 1
+- Browser: Mozilla Firefox 35.0     
 - Contriborad empty (no creted boards)    
   
 ### Test case steps

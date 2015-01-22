@@ -1,4 +1,4 @@
-# Test case 1
+# Board creation and removing
 > Id: 1  
 > Owner: Niko Lehtovirta  
 > Date: 22.01.2014  
